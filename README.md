@@ -2,7 +2,6 @@
 
 ## DReSS: A Training-Free Design-Reflect-Select-Salvage Framework for Multi-Step Garment Image Editing
 
-**DReSS：面向多步骤服装图像编辑的无需训练设计-反思-选择-补救框架**
 
 This repository hosts the project page for **DReSS**.  
 Code and additional materials will be released here.
